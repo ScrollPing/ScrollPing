@@ -14,13 +14,13 @@ ScrollPing is a free Telegram bot that messages you when a manga, manhwa or nove
 <tr>
 <td align="center" width="33%"><img src="docs/images/start.jpg" width="230"><br><b>1. Open the bot</b><br>Tap Start in Telegram. That is the whole sign-up.</td>
 <td align="center" width="33%"><img src="docs/images/add.jpg" width="230"><br><b>2. Paste a link</b><br>Send /add and a link to any series or chapter on a supported site.</td>
-<td align="center" width="33%"><img src="docs/images/alert.jpg" width="230"><br><b>3. Get pinged</b><br>When a new chapter drops, you get a message with a direct link.</td>
+<td align="center" width="33%"><img src="docs/images/alert.jpg" width="230"><br><b>3. Get pinged</b><br>When a new chapter drops, you get a message with a link to the original site.</td>
 </tr>
 </table>
 
 ## Features
 
-- **Straight to the source.** Every alert links to the original site and its latest chapter, so you read it the way it was made.
+- **Straight to the source.** Every alert opens the original site, on the chapter or the series page, depending on the site, so you read it the way it was made.
 - **Paste and done.** No searching, no importing. One link adds a series.
 - **Your timing, per site and per series.** Early alerts for members, or a message when the chapter is free.
 - **Your reading status.** Reading, completed, on hiatus. Only the series you are reading send alerts.
@@ -30,19 +30,23 @@ ScrollPing is a free Telegram bot that messages you when a manga, manhwa or nove
 
 ## Supported sites
 
-| Site | Alerts | Locked chapters |
+| Site | Alerts open | Early access and locked chapters |
 |---|---|---|
-| Asura Scans | New chapters | Early access for members, or a message when the chapter unlocks |
-| Hive Toons | New chapters | Locked chapters are marked with 🔒 |
-| Vortex Scans | New chapters | Locked chapters are marked with 🔒 |
-| KunManga | New chapters | None |
-| mgeko | New chapters | None |
+| Tappytoon | The title page | Plain chapter alert, without a chapter number. Whether a chapter is free or needs coins depends on the comic |
+| Asura Scans | The chapter page | Early access for members, or a message when the chapter unlocks |
+| Comix | The title page | None. Only the newest updates are listed |
+| Hive Toons | The chapter page | Locked chapters are marked with 🔒 |
+| Flame Comics | The chapter page | None |
+| Manhuaplus | The chapter page | None |
+| KunManga | The chapter page | None |
+| Vortex Scans | The chapter page | Locked chapters are marked with 🔒 |
+| mgeko | The chapter page | None |
 
-More sites are planned. ScrollPing is not affiliated with any of the sites listed, and every alert sends you to the original site.
+When a site does not give a chapter link for a series, the alert opens its title page and says so. Want another site? Send `/feedback` in the bot and choose Request a website. ScrollPing is not affiliated with any of the sites listed, and every alert sends you to the original site.
 
 ## Early access
 
-Some sites release chapters to paying members first. ScrollPing never unlocks or shows anything, it only tells you when a chapter appears. On Asura Scans you choose whether you hear early (members) or when the chapter is free, once per site and again per series. You set it the first time you add a series and can change it any time in `/settings`.
+Some sites release chapters to paying members first. ScrollPing never unlocks or shows anything, it only tells you when a chapter appears. On Asura Scans you choose whether you hear early (members) or when the chapter is free, once per site and again per series. You set it the first time you add a series and can change it any time in `/settings`. Tappytoon alerts do not say whether a chapter is free or needs coins, because that depends on the comic. Comix, Flame Comics, Manhuaplus, KunManga and mgeko have no early access.
 
 ## Commands
 
@@ -73,8 +77,8 @@ Send `/feedback` in the bot to report a bug, share an idea, request a website or
 
 - Supported sites are checked about **hourly**, so alerts arrive within roughly an hour of a chapter appearing.
 - Before launch, ScrollPing ran an **IP viability test**: 18 runs over 51 hours on GitHub Actions, all passing.
-- The project has **1,600+ automated tests**, and a security review of its code and database permissions was completed and fixed before this release.
-- Failures are isolated per site, so one site having trouble never stops alerts from the others.
+- The project has an **extensive automated test suite**, and a security review of its code and database permissions was completed and fixed before this release.
+- Failures are isolated per site, so one site having trouble never stops alerts from the others. If a site stays unreachable for several hours, its followers get a short message that updates are delayed, and another when it is back.
 
 ## Documentation
 
@@ -82,11 +86,11 @@ Guides for every command and feature are in [`docs/`](docs/README.md).
 
 ## Your data
 
-ScrollPing stores your Telegram ID, the series you follow and your settings. It does not store your name or phone number, and apart from feedback you choose to send it does not keep your messages. Feedback is kept without your Telegram ID. `/stop` deletes your account and everything stored with it. Read the full [Privacy Policy](https://scrollping.pages.dev/privacy.html) and [Terms](https://scrollping.pages.dev/terms.html).
+ScrollPing stores your Telegram ID, the series you follow and your settings. It does not store your name or phone number, and apart from feedback you choose to send it does not keep your messages. Feedback is stored separately and kept without your Telegram ID. `/stop` deletes your account and everything stored with it. Read the full [Privacy Policy](https://scrollping.pages.dev/privacy.html) and [Terms](https://scrollping.pages.dev/terms.html).
 
-## Status and roadmap
+## Status
 
-ScrollPing is live on Telegram and in an early, invite-limited phase while the limits are raised in steps. Planned next, depending on how many people use it: more supported sites, Discord and browser notifications, and a web dashboard.
+ScrollPing is live on Telegram, in an early phase with a limited number of accounts while it is tested.
 
 ## This repository
 

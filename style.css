@@ -113,3 +113,12 @@ dialog .row{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}dialog 
 .about .fine{font-size:.88rem;margin-top:.8rem}
 @media(max-width:700px){.about p,.about .socials{padding-right:1.8rem}}
 @media(max-width:700px){.menu a{padding:.45rem .55rem;font-size:.94rem}}
+.more{display:inline-block;margin-top:1.4rem;background:var(--card);color:var(--tx);border:2.5px solid var(--ib);border-radius:14px;padding:.7rem 1.3rem;font:700 1rem Outfit,sans-serif;cursor:pointer;box-shadow:4px 4px 0 var(--sh);transition:transform .12s,box-shadow .12s}
+.more:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--sh)}
+.more:focus-visible{outline:3px solid var(--lk);outline-offset:4px}
+#all{max-width:600px;max-height:88vh;overflow:auto}
+#all h3{margin-top:0}
+#all .tiles{grid-template-columns:repeat(3,1fr);gap:.9rem;margin:0 0 1.3rem;padding:0 6px 6px 0}
+#all .tiles img{padding:0;background:none;border-radius:0}
+@media(prefers-reduced-motion:reduce){.more{transition:none}}
+@media(max-width:520px){#all .tiles{grid-template-columns:repeat(2,1fr)}}

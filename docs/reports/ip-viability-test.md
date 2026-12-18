@@ -1,5 +1,7 @@
 # IP viability test
 
+> This report covers the launch checks only. Sites added since are listed in the [changelog](../changelog.md).
+
 Before building ScrollPing, we tested whether its hourly checks would work reliably from GitHub Actions, rather than assuming they would.
 
 ## What was tested

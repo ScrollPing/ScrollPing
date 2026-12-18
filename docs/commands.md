@@ -17,6 +17,8 @@
 
 <br clear="right">
 
+<p align="center"><img src="images/list.jpg" width="260" alt="The /list menu in Telegram with one button per site and how many series you follow there"> &nbsp; <img src="images/help.jpg" width="260" alt="The /help message in Telegram listing commands, supported websites and a short data note"></p>
+
 ## Sending feedback
 
 <p align="center"><img src="images/feedback.jpg" width="420" alt="The /feedback menu in Telegram with Bug, Idea, Request a website, Other and Cancel buttons"></p>
