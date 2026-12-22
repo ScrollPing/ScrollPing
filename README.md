@@ -4,7 +4,7 @@
 ScrollPing is a free Telegram bot that messages you when a manga, manhwa or novel you follow gets a new chapter,<br>with a link straight to the original site.
 </p>
 
-<p align="center"><a href="https://t.me/scrollpingbot"><b>Start on Telegram</b></a> &nbsp;·&nbsp; <a href="https://scrollping.pages.dev">Website</a> &nbsp;·&nbsp; <a href="https://scrollping.pages.dev/privacy.html">Privacy</a> &nbsp;·&nbsp; <a href="https://scrollping.pages.dev/terms.html">Terms</a></p>
+<p align="center"><a href="https://t.me/scrollpingbot"><b>Start on Telegram</b></a> &nbsp;·&nbsp; <a href="https://scrollping.app">Website</a> &nbsp;·&nbsp; <a href="https://scrollping.app/privacy.html">Privacy</a> &nbsp;·&nbsp; <a href="https://scrollping.app/terms.html">Terms</a></p>
 
 ---
 
@@ -86,7 +86,7 @@ Guides for every command and feature are in [`docs/`](docs/README.md).
 
 ## Your data
 
-ScrollPing stores your Telegram ID, the series you follow and your settings. It does not store your name or phone number, and apart from feedback you choose to send it does not keep your messages. Feedback is stored separately and kept without your Telegram ID. `/stop` deletes your account and everything stored with it. Read the full [Privacy Policy](https://scrollping.pages.dev/privacy.html) and [Terms](https://scrollping.pages.dev/terms.html).
+ScrollPing stores your Telegram ID, the series you follow and your settings. It does not store your name or phone number, and apart from feedback you choose to send it does not keep your messages. Feedback is stored separately and kept without your Telegram ID. `/stop` deletes your account and everything stored with it. Read the full [Privacy Policy](https://scrollping.app/privacy.html) and [Terms](https://scrollping.app/terms.html).
 
 ## Status
 
@@ -129,3 +129,5 @@ Without the owner's prior written permission, you may not:
 - use the ScrollPing name or branding.
 
 Reading and evaluating the project is welcome. To ask for permission, contact the owner through the GitHub profile.
+
+<p align="center">Built by <a href="https://hvcodes.me/">HVcodes</a></p>

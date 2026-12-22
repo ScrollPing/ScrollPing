@@ -11,4 +11,4 @@ ScrollPing is a free Telegram bot that messages you when a manga, manhwa or nove
 | [IP viability test](reports/ip-viability-test.md) | The test run before launch to confirm the checks are reliable |
 | [Changelog](changelog.md) | What changed and when |
 
-Privacy and terms: see the [Privacy Policy](https://scrollping.pages.dev/privacy.html) and the [Terms](https://scrollping.pages.dev/terms.html).
+Privacy and terms: see the [Privacy Policy](https://scrollping.app/privacy.html) and the [Terms](https://scrollping.app/terms.html).

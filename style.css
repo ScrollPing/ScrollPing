@@ -122,3 +122,5 @@ dialog .row{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}dialog 
 #all .tiles img{padding:0;background:none;border-radius:0}
 @media(prefers-reduced-motion:reduce){.more{transition:none}}
 @media(max-width:520px){#all .tiles{grid-template-columns:repeat(2,1fr)}}
+#sites>.tiles{grid-template-columns:repeat(4,1fr)}
+@media(max-width:700px){#sites>.tiles{grid-template-columns:repeat(2,1fr)}}

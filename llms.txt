@@ -32,7 +32,7 @@ Chapter alerts on Telegram are free to use.
 Send /feedback in the bot and choose Bug, Idea, Request a website or Other. Feedback is kept without your Telegram ID.
 
 ## Website
-https://scrollping.pages.dev
+https://scrollping.app
 
 ## Official accounts
 - Telegram channel: https://t.me/ScrollPing

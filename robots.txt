@@ -10,4 +10,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://scrollping.pages.dev/sitemap.xml
+Sitemap: https://scrollping.app/sitemap.xml

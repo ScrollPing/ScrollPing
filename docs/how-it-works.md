@@ -38,4 +38,4 @@ Each series has a status: reading, completed, on hiatus or left. Only series mar
 
 ## Your data
 
-ScrollPing stores your Telegram ID, the series you follow and your settings, and `/stop` deletes everything. Feedback you send with `/feedback` is kept without your Telegram ID. Details are in the [Privacy Policy](https://scrollping.pages.dev/privacy.html).
+ScrollPing stores your Telegram ID, the series you follow and your settings, and `/stop` deletes everything. Feedback you send with `/feedback` is kept without your Telegram ID. Details are in the [Privacy Policy](https://scrollping.app/privacy.html).

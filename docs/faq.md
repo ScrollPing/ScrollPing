@@ -23,7 +23,7 @@ Supported sites are checked about hourly, and you are messaged when a new chapte
 No. It only sends you a link to the original site and its latest chapter.
 
 ## What does ScrollPing store?
-Your Telegram ID, the series you follow and your settings. If you send feedback, the message is kept, but your Telegram ID is removed from it by the end of the day. Read the [Privacy Policy](https://scrollping.pages.dev/privacy.html) for details and retention periods.
+Your Telegram ID, the series you follow and your settings. If you send feedback, the message is kept, but your Telegram ID is removed from it by the end of the day. Read the [Privacy Policy](https://scrollping.app/privacy.html) for details and retention periods.
 
 ## How do I report a bug or request a website?
 Send `/feedback` in the bot and pick Bug, Idea, Request a website or Other. You can send up to 3 a day.
