@@ -6,7 +6,7 @@ Some sites release chapters to paying members first. ScrollPing does not unlock 
 
 The first time you add a series from Asura Scans, ScrollPing asks which kind of account you have. You can change it any time in `/settings`.
 
-- **Member:** you get an alert as soon as the early-access chapter appears.
+- **Member:** you get an alert at the next check after the early-access chapter appears.
 - **Not a member:** you get a message when the chapter unlocks for everyone. Early-access chapters there unlock after about six hours, and the alert shows how long is left.
 
 You can also override your choice for a single series: follow your site setting, always hear early, or only hear when it is free.
