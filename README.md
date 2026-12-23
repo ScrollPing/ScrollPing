@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/images/banner.png" alt="ScrollPing" width="620"></p>
 
 <p align="center">
-ScrollPing is a free Telegram bot that messages you when a manga, manhwa or novel you follow gets a new chapter,<br>with a link straight to the original site.
+ScrollPing is a free Telegram bot that messages you when a manga, manhwa or manhua you follow gets a new chapter,<br>with a link straight to the original site.
 </p>
 
 <p align="center"><a href="https://t.me/scrollpingbot"><b>Start on Telegram</b></a> &nbsp;·&nbsp; <a href="https://scrollping.app">Website</a> &nbsp;·&nbsp; <a href="https://scrollping.app/privacy.html">Privacy</a> &nbsp;·&nbsp; <a href="https://scrollping.app/terms.html">Terms</a></p>
@@ -55,10 +55,10 @@ Some sites release chapters to paying members first. ScrollPing never unlocks or
 | Command | What it does |
 |---|---|
 | `/start` | Create your account and see a short welcome |
-| `/add` | Follow a novel by pasting its link |
-| `/list` | Your novels |
+| `/add` | Follow a series by pasting its link |
+| `/list` | Your series |
 | `/settings` | Early-access account type |
-| `/remove` | Stop following a novel |
+| `/remove` | Stop following a series |
 | `/status` | Change a reading status |
 | `/stop` | Pause, or delete your account |
 | `/feedback` | Send a bug report, an idea or a website request |

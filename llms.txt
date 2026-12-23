@@ -1,6 +1,6 @@
 # ScrollPing
 
-> ScrollPing is a free Telegram bot (@scrollpingbot) that messages you when a manga, manhwa or novel you follow gets a new chapter. Each alert opens the original site, on the chapter or the series page, depending on the site. ScrollPing does not host or show chapters.
+> ScrollPing is a free Telegram bot (@scrollpingbot) that messages you when a manga, manhwa or manhua you follow gets a new chapter. Each alert opens the original site, on the chapter or the series page, depending on the site. ScrollPing does not host or show chapters.
 
 ## How it works
 - Open https://t.me/scrollpingbot and tap Start.
@@ -8,14 +8,14 @@
 - When a new chapter appears you get a Telegram message with a link to the original site.
 
 ## Supported sites
-Tappytoon, Asura Scans, Comix, Hive Toons, Flame Comics, Manhuaplus, KunManga, Vortex Scans, mgeko. Sites are checked about hourly. Tappytoon alerts have no chapter number. Comix lists only its newest updates and its alerts open the title page.
+Tappytoon, Asura Scans, Comix, Hive Toons, Flame Comics, Manhuaplus, KunManga, Vortex Scans, Mgeko. Sites are checked about hourly. Tappytoon alerts have no chapter number. Comix lists only its newest updates and its alerts open the title page.
 
 ## Commands
 - /start: create your account
-- /add: follow a novel
-- /list: your novels
+- /add: follow a series
+- /list: your series
 - /settings: early-access account type
-- /remove: stop following a novel
+- /remove: stop following a series
 - /status: change a reading status (reading, completed, on hiatus)
 - /stop: pause or delete your account
 - /feedback: send a bug report, an idea or a website request (3 a day)
@@ -23,7 +23,7 @@ Tappytoon, Asura Scans, Comix, Hive Toons, Flame Comics, Manhuaplus, KunManga, V
 - /cancel: cancel what you were doing
 
 ## Early access
-Some sites release chapters to members first. On asurascans you can set whether you hear early (members) or when the chapter is free, per site or per series. On hivetoons and vortexscans, locked chapters are marked with a lock in the alert. Tappytoon has free and coin chapters, and alerts do not say which, since that depends on the comic. Comix, Flame Comics, Manhuaplus, KunManga and mgeko have no early access.
+Some sites release chapters to members first. On Asura Scans you can set whether you hear early (members) or when the chapter is free, per site or per series. On Hive Toons and Vortex Scans, locked chapters are marked with a lock in the alert. Tappytoon has free and coin chapters, and alerts do not say which, since that depends on the comic. Comix, Flame Comics, Manhuaplus, KunManga and mgeko have no early access.
 
 ## Pricing
 Chapter alerts on Telegram are free to use.

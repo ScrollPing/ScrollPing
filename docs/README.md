@@ -1,6 +1,6 @@
 # ScrollPing documentation
 
-ScrollPing is a free Telegram bot that messages you when a manga, manhwa or novel you follow gets a new chapter, with a link straight to the original site. These pages explain how to use it.
+ScrollPing is a free Telegram bot that messages you when a manga, manhwa or manhua you follow gets a new chapter, with a link straight to the original site. These pages explain how to use it.
 
 | Page | What it covers |
 |---|---|
