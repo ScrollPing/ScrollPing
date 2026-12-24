@@ -107,7 +107,7 @@ assets/      logo, site tiles, screenshots, fonts, icons
 
 ## Community
 
-Follow along or say hello: [Telegram channel](https://t.me/ScrollPing) · [X](https://x.com/ScrollPingbot) · [Reddit](https://www.reddit.com/user/ScrollPing) · [r/ScrollPing](https://www.reddit.com/r/ScrollPing)
+Follow along or say hello: [Telegram channel](https://t.me/ScrollPing) · [X](https://x.com/ScrollPingbot) · [Instagram](https://www.instagram.com/scrollpingbot) · [Reddit](https://www.reddit.com/user/ScrollPing) · [r/ScrollPing](https://www.reddit.com/r/ScrollPing)
 
 These are ScrollPing's only official accounts. ScrollPing has no other social accounts, so any other account using the ScrollPing name is not ours.
 

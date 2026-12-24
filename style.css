@@ -109,6 +109,7 @@ dialog .row{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}dialog 
 .about{margin-bottom:1.6rem}.about h2{font-size:1.3rem;margin:0 0 .6rem}.about p{margin:.35rem 0;max-width:62ch}
 .socials{list-style:none;margin:1rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}
 .socials a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--card);border:1px solid var(--ln);color:var(--mu);transition:color .15s,border-color .15s}
+.socials a.chan{display:flex;align-items:center;gap:.45rem;width:auto;padding:0 .9rem;border-radius:999px;text-decoration:none}
 .socials a:hover{color:var(--lk);border-color:var(--lk)}
 .about .fine{font-size:.88rem;margin-top:.8rem}
 @media(max-width:700px){.about p,.about .socials{padding-right:1.8rem}}
