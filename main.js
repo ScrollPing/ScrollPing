@@ -27,3 +27,8 @@ var al=dlg('all',['allClose']),ao=$('allOpen');if(al&&ao)ao.addEventListener('cl
 var q=dlg('qr',['qrDone','qrGo']),qo=$('qrOpen');if(q&&qo)qo.addEventListener('click',function(){q.showModal()});
 document.querySelectorAll('.menu a').forEach(function(a){a.addEventListener('click',function(e){var h=a.getAttribute('href')||'',i=h.indexOf('#');if(i<0)return;var el=$(h.slice(i+1));if(el){e.preventDefault();el.scrollIntoView({behavior:rm?'auto':'smooth'})}})});
 })();
+// tag bot links so sign-ups show where the visitor came from (/ig, /x, /r are rewrites of the home page)
+(function(){
+var p=location.pathname.replace(/^\/|\/$/g,''),s=/^(ig|x|r)$/.test(p)?'site_'+p:'site';
+document.querySelectorAll('a[href="https://t.me/scrollpingbot"]').forEach(function(a){a.href+='?start='+s});
+})();
